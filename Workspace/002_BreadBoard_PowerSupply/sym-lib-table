@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "digikey-symbols") (type "KiCad") (uri "${KIPRJMOD}/digikey-kicad-library-master/digikey-symbols") (options "") (descr ""))
+)

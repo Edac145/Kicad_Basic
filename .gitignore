@@ -1,0 +1,101 @@
+# === STM32 / Eclipse Workspace Ignore File ===
+
+# Ignore Eclipse workspace metadata
+.metadata/
+*.launch
+*.log
+*.bak
+
+# Eclipse/IDE specific files and folders
+#.metadata/
+#.settings/
+#.project
+#.cproject
+#.externalToolBuilders/
+#.history/
+
+# Ignore build and debug output directories
+Debug/
+Release/
+build/
+out/
+bin/
+obj/
+*.elf
+*.hex
+*.map
+*.list
+
+# Ignore CubeMX-generated temporary and backup files
+*.ioc-backup
+*.svd
+*.dep
+*.pyc
+*.tmp
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore user-specific IDE config files
+*.prefs
+*.user
+*.swp
+*.swo
+*.swn
+*.autosave
+
+# ===== C / C++ Build Files =====
+*.o
+*.obj
+*.lo
+*.la
+*.al
+*.libs
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+*.i*
+*.pdb
+*.mod
+*.sdf
+*.db
+*.idb
+*.ilk
+*.manifest
+*.exp
+*.lib
+*.a
+
+# ===== VS Code =====
+.vscode/
+
+# ------------------------
+# Ignore compressed files
+# ------------------------
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.tgz
+*.bz2
+*.xz
+
+# ------------------------
+# Ignore specific folders (by name, anywhere in repo)
+# ------------------------
+/Instructor/
+/Downloads/
+
+# If you want to ignore folders by exact name anywhere (not only root)
+**/Instructor/
+
+# Ignore backup or lock files
+*.lock
+*~
